@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Point Pro 3 | Solução de Pagamentos</title>
+
+<!-- META PIXEL -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+// 🔥 COLE SEU PIXEL AQUI
+fbq('init', 'SEU_PIXEL_ID_AQUI');
+
+fbq('track', 'PageView');
+fbq('track', 'ViewContent');
+</script>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #222;
+}
+.container {
+    padding: 20px;
+    max-width: 420px;
+    margin: auto;
+}
+h1 {
+    color: #009ee3;
+    font-size: 22px;
+    text-align: center;
+}
+.sub {
+    font-size: 14px;
+    color: #555;
+    text-align: center;
+    margin-top: 6px;
+}
+.img-box {
+    text-align: center;
+    margin-top: 15px;
+}
+.img-box img {
+    width: 180px;
+}
+.highlight {
+    background: #e6f7ff;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-top: 12px;
+    text-align: center;
+}
+.box {
+    background: #f5f5f5;
+    padding: 14px;
+    border-radius: 10px;
+    margin-top: 15px;
+    font-size: 14px;
+}
+.prova {
+    font-size: 13px;
+    color: #333;
+    margin-top: 12px;
+    text-align: center;
+}
+.cta-box {
+    margin-top: 15px;
+}
+.btn-mid {
+    background: #009ee3;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    width: 100%;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.btn {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #009ee3;
+    color: white;
+    padding: 16px;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.safe {
+    font-size: 12px;
+    color: #666;
+    margin-top: 8px;
+    text-align: center;
+}
+.footer {
+    font-size: 11px;
+    color: #777;
+    margin-top: 20px;
+    text-align: center;
+    padding-bottom: 90px;
+}
+</style>
+
+<script>
+function irCheckout() {
+    fbq('track', 'InitiateCheckout');
+    window.location.href = "https://mpago.li/1WwbC1W";
+}
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Point Pro 3</h1>
+<p class="sub">Receba pagamentos no cartão de forma simples no seu dia a dia</p>
+
+<div class="img-box">
+<img src="img-page.png" alt="Maquininha Point Pro 3">
+</div>
+
+<div class="highlight">
+Condições especiais disponíveis diretamente no site oficial
+</div>
+
+<div class="box">
+✔ Aceita débito, crédito e parcelamento<br>
+✔ Recebimento rápido das vendas<br>
+✔ Sem mensalidade<br>
+✔ Ideal para autônomos e pequenos negócios
+</div>
+
+<div class="prova">
++ de milhares de vendedores já utilizam maquininhas para facilitar suas vendas
+</div>
+
+<div class="cta-box">
+<button class="btn-mid" onclick="irCheckout()">
+VER CONDIÇÕES DA MINHA POINT PRO 3
+</button>
+</div>
+
+<div class="safe">
+✔ Sem compromisso • ✔ Você decide no site oficial
+</div>
+
+<div class="footer">
+Ao continuar, você será direcionado ao ambiente oficial do Mercado Pago para verificar disponibilidade e condições atualizadas.<br><br>
+🔒 Navegação segura<br>
+🚚 Envio para todo Brasil
+</div>
+
+</div>
+
+<button class="btn" onclick="irCheckout()">
+VER CONDIÇÕES AGORA
+</button>
+
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=SEU_PIXEL_ID_AQUI&ev=PageView&noscript=1"/>
+</noscript>
+
+</body>
+</html>
